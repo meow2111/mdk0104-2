@@ -1,3 +1,4 @@
+mkdir -p ~/bash_lesson/backup_example
 cd ~/bash_lesson/backup_example
 mkdir -p test_data/documents
 mkdir -p test_data/images
@@ -89,4 +90,5 @@ log_message "Резервное копирование завершено усп
 log_message "Лог сохранен: $LOG_FILE"
 
 echo -e "\n${YELLOW}Последние записи в логе:${NC}"
+
 tail -5 "$LOG_FILE"
